@@ -104,8 +104,5 @@ Sample data is loaded each time the program starts (12 products, P001–P012).
 
 ## Author
 
-**S. Sasarish** (Student ID E157281), BSc top-up, Kingston University via ESoft
+**S. Sasarish**, BSc top-up, Kingston University via ESoft
 
-## Academic note
-
-This project was submitted as coursework. If you are a student, do not copy it for your own submission.
